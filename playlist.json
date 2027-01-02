@@ -66,11 +66,21 @@
   {
     "id": "diep khuc mua xuan",
     "title": "Điệp khúc mùa xuân",
-    "artist": "Dam Vinh Hunh",
+    "artist": "Dam Vinh Hung",
     "aliases": [
       "Diep khuc mua xuan",
 	  "Bai hat xuan Dam Vinh Hung"
     ],
     "url": "https://raw.githubusercontent.com/tbstechbs-netizen/xiaozhi-mp3-library/main/mp3/Diep_khuc_mua_xuan.mp3"
-  }    
+  },
+  {
+    "id": "mua xuan oi",
+    "title": "Mùa xuân ơi",
+    "artist": "Bich Phuong",
+    "aliases": [
+      "Mua xuan oi",
+	  "Xuan Xuan oi xuan da ve"
+    ],
+    "url": "https://raw.githubusercontent.com/tbstechbs-netizen/xiaozhi-mp3-library/main/mp3/Mua_xuan_oi.mp3"
+  }  
 ]
