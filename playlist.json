@@ -62,5 +62,15 @@
       "Chuyen cu bo qua"
     ],
     "url": "https://raw.githubusercontent.com/tbstechbs-netizen/xiaozhi-mp3-library/main/mp3/Chuyen_cu_bo_qua.mp3"
-  }  
+  },
+  {
+    "id": "diep khuc mua xuan",
+    "title": "Điệp khúc mùa xuân",
+    "artist": "Dam Vinh Hunh",
+    "aliases": [
+      "Diep khuc mua xuan",
+	  "Bai hat xuan Dam Vinh Hung"
+    ],
+    "url": "https://raw.githubusercontent.com/tbstechbs-netizen/xiaozhi-mp3-library/main/mp3/Diep_khuc_mua_xuan.mp3"
+  }    
 ]
