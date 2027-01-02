@@ -50,8 +50,17 @@
     "artist": "Phuong My Chi",
     "aliases": [
       "Ngay tet que em",
-	    "Tet tet den roi"
+	  "Tet tet den roi"
     ],
     "url": "https://raw.githubusercontent.com/tbstechbs-netizen/xiaozhi-mp3-library/main/mp3/Ngay_tet_que_em.mp3"
-  }
+  },
+  {
+    "id": "chuyen cu bo qua",
+    "title": "Chuyện cũ bỏ qua",
+    "artist": "Truc Nhan",
+    "aliases": [
+      "Chuyen cu bo qua"
+    ],
+    "url": "https://raw.githubusercontent.com/tbstechbs-netizen/xiaozhi-mp3-library/main/mp3/Chuyen_cu_bo_qua.mp3"
+  }  
 ]
